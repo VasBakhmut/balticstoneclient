@@ -1,0 +1,219 @@
+.home-enquiry {
+  background: var(--soft);
+  border-top: 1px solid var(--line);
+}
+.home-enquiry-heading {
+  max-width: 760px;
+  margin-bottom: 48px;
+}
+.home-enquiry-heading > p:last-child {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+  margin-top: 24px;
+  max-width: 580px;
+}
+.home-enquiry-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: clamp(36px, 6vw, 90px);
+  align-items: start;
+}
+.home-enquiry-grid h3 {
+  font-size: 26px;
+  font-weight: 500;
+  margin-bottom: 28px;
+}
+.enquiry-form {
+  font-size: 14px;
+}
+.enquiry-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.enquiry-field {
+  min-width: 0;
+  margin-bottom: 24px;
+}
+.enquiry-fields .enquiry-field {
+  margin-bottom: 0;
+}
+.enquiry-fields + .enquiry-field {
+  margin-top: 24px;
+}
+.enquiry-field label {
+  display: block;
+  margin-bottom: 9px;
+  font-size: 13px;
+  font-weight: 500;
+}
+.enquiry-field label > span {
+  font-weight: 400;
+  font-size: 11px;
+  color: var(--muted);
+}
+.enquiry-field input,
+.enquiry-field select,
+.enquiry-field textarea {
+  width: 100%;
+  display: block;
+  min-height: 50px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+  padding: 12px 14px;
+  transition: border-color var(--ease);
+}
+.enquiry-field textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+.enquiry-field select {
+  appearance: none;
+  padding-right: 40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='m1 1 6 6 6-6' fill='none' stroke='%23242720' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+.enquiry-field input:hover,
+.enquiry-field select:hover,
+.enquiry-field textarea:hover {
+  border-color: var(--muted);
+}
+.enquiry-field input:focus-visible,
+.enquiry-field select:focus-visible,
+.enquiry-field textarea:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+  border-color: var(--ink);
+}
+.enquiry-field [aria-invalid="true"] {
+  border-color: #a32323;
+}
+.field-help,
+.enquiry-explanation {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+.field-help {
+  margin-top: 8px;
+}
+.field-error {
+  font-size: 12px;
+  color: #a32323;
+  margin-top: 8px;
+}
+.enquiry-explanation {
+  margin-bottom: 20px;
+  max-width: 58ch;
+}
+.enquiry-form button {
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.enquiry-form > .button:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: white;
+}
+.enquiry-draft {
+  padding: 24px;
+  border: 1px solid var(--line);
+  background: white;
+  margin-top: 24px;
+}
+.enquiry-draft p {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+.home-showroom {
+  min-width: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+.home-showroom-details {
+  padding: 30px;
+}
+.home-showroom-details h3 {
+  margin-bottom: 16px;
+}
+.home-showroom-details address {
+  font-style: normal;
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+.home-showroom-details > a:first-of-type {
+  display: block;
+  font-size: 24px;
+  letter-spacing: -0.025em;
+  margin-top: 16px;
+}
+.home-showroom-details .text-link {
+  margin-top: 8px;
+  font-size: 12px;
+}
+.showroom-map {
+  position: relative;
+  min-height: 340px;
+  background: var(--soft);
+  border-top: 1px solid var(--line);
+}
+.showroom-map-frame {
+  display: block;
+  border: 0;
+  width: 100%;
+  height: 340px;
+}
+.map-loading {
+  padding: 30px;
+  color: var(--muted);
+  font-size: 14px;
+}
+@media (max-width: 900px) {
+  .home-enquiry-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+  .home-showroom {
+    display: grid;
+    grid-template-columns: 0.8fr 1fr;
+  }
+  .showroom-map {
+    border-top: 0;
+    border-left: 1px solid var(--line);
+  }
+}
+@media (max-width: 600px) {
+  .home-enquiry-heading {
+    margin-bottom: 32px;
+  }
+  .home-enquiry-grid h3 {
+    font-size: 24px;
+  }
+  .enquiry-fields {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .home-showroom {
+    display: block;
+  }
+  .home-showroom-details {
+    padding: 26px 22px;
+  }
+  .showroom-map {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    min-height: 300px;
+  }
+  .showroom-map-frame {
+    height: 300px;
+  }
+}

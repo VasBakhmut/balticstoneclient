@@ -1,0 +1,156 @@
+/* Mobile copy alignment requested by the client. Desktop layout is retained. */
+@media (max-width: 760px) {
+  .home-page,
+  .inner-page,
+  .site-footer {
+    text-align: center;
+  }
+  .home-page p,
+  .inner-page p,
+  .site-footer p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-editorial .hero-content {
+    margin-inline: auto;
+    width: 100%;
+  }
+  .hero-editorial .hero-content > .eyebrow {
+    margin-inline: auto;
+  }
+  .hero-actions {
+    justify-content: center;
+  }
+  .scene-selector button {
+    text-align: center;
+  }
+  .scene-preview,
+  .scene-selector button > span:nth-child(2) {
+    margin-inline: auto;
+  }
+  .credentials > p,
+  .credentials > a {
+    padding-left: 0;
+    padding-right: 0;
+    border-left: 0;
+  }
+  .story-heading,
+  .story-copy,
+  .material-story-copy {
+    width: 100%;
+  }
+  .story-heading h2,
+  .material-story-copy h2,
+  .home-enquiry-heading {
+    margin-inline: auto;
+  }
+  .story-experience {
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+  .story-experience > span {
+    margin-inline: auto;
+  }
+  .intro-copy .text-link {
+    justify-self: center;
+  }
+  .caption {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .caption h2,
+  .caption h3,
+  .caption span {
+    max-width: 100%;
+  }
+  .project-detail-strip {
+    justify-content: center;
+  }
+  .signature-title {
+    text-align: center;
+    left: var(--space);
+    right: var(--space);
+  }
+  .material-links > a {
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+  }
+  .material-editorial-image > span {
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: calc(100% - 30px);
+  }
+  .review-stars {
+    margin-inline: auto;
+  }
+  .review figcaption {
+    justify-content: center;
+  }
+  .faq-list summary {
+    justify-content: center;
+    position: relative;
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  .faq-list summary > span {
+    position: absolute;
+    right: 0;
+    top: calc(50% - 7px);
+  }
+  .faq-list details > p {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .service-list > a {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .project-next {
+    justify-content: center;
+  }
+  .standalone {
+    margin-inline: auto;
+  }
+  .footer-invitation-action {
+    align-items: center;
+  }
+  .footer-identity .brand {
+    margin-inline: auto;
+  }
+  .footer-link-column {
+    align-items: center;
+  }
+  .footer-phone {
+    margin-inline: auto;
+  }
+  .footer-signoff {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .mobile-menu nav {
+    text-align: center;
+  }
+  .home-enquiry-heading {
+    max-width: 100%;
+  }
+  .home-enquiry-heading > p:last-child {
+    margin-inline: auto;
+  }
+  .enquiry-field label,
+  .field-help,
+  .field-error,
+  .enquiry-explanation,
+  .enquiry-draft {
+    text-align: center;
+  }
+  .enquiry-field input,
+  .enquiry-field textarea,
+  .enquiry-field select {
+    text-align: left;
+  }
+}
